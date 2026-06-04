@@ -1,0 +1,15 @@
+{
+  "id": 1,
+  "username": "john_doe",
+  "email": "john.doe@example.com",
+  "age": 30,
+  "isActive": true,
+  "roles": ["user", "moderator"],
+  "profile": {
+    "firstName": "John",
+    "lastName": "Doe",
+    "bio": "Software developer with a passion for open source.",
+    "website": "https://johndoe.dev"
+  },
+  "createdAt": "2026-01-15T10:30:00Z"
+}

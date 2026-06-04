@@ -1,0 +1,14 @@
+{
+  "id": 3,
+  "username": "alice_smith",
+  "email": "alice@example.com",
+  "age": 25,
+  "isActive": false,
+  "roles": ["admin"],
+  "profile": {
+    "firstName": "Alice",
+    "lastName": "Smith",
+    "bio": "DevOps engineer and cloud enthusiast."
+  },
+  "createdAt": "2026-02-20T14:22:00Z"
+}

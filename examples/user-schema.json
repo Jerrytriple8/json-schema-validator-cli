@@ -1,0 +1,75 @@
+{
+  "$schema": "http://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.com/user.schema.json",
+  "title": "User",
+  "description": "A user in the system",
+  "type": "object",
+  "properties": {
+    "id": {
+      "description": "The unique identifier for a user",
+      "type": "integer",
+      "minimum": 1
+    },
+    "username": {
+      "description": "The user's username",
+      "type": "string",
+      "minLength": 3,
+      "maxLength": 30,
+      "pattern": "^[a-zA-Z0-9_]+$"
+    },
+    "email": {
+      "description": "The user's email address",
+      "type": "string",
+      "format": "email"
+    },
+    "age": {
+      "description": "Age in years",
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 150
+    },
+    "isActive": {
+      "description": "Whether the user account is active",
+      "type": "boolean"
+    },
+    "roles": {
+      "description": "User roles",
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": ["admin", "user", "moderator", "guest"]
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "profile": {
+      "description": "User profile information",
+      "type": "object",
+      "properties": {
+        "firstName": {
+          "type": "string",
+          "minLength": 1
+        },
+        "lastName": {
+          "type": "string",
+          "minLength": 1
+        },
+        "bio": {
+          "type": "string",
+          "maxLength": 500
+        },
+        "website": {
+          "type": "string",
+          "format": "uri"
+        }
+      },
+      "required": ["firstName", "lastName"]
+    },
+    "createdAt": {
+      "description": "Account creation timestamp",
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "required": ["id", "username", "email", "isActive", "roles"]
+}

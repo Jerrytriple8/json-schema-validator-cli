@@ -1,0 +1,12 @@
+{
+  "id": 2,
+  "username": "ab",
+  "email": "invalid-email",
+  "age": -5,
+  "isActive": true,
+  "roles": ["user", "user"],
+  "profile": {
+    "firstName": "Jane"
+  },
+  "createdAt": "not-a-date"
+}
